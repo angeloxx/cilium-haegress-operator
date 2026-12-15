@@ -6,7 +6,7 @@ require (
 	github.com/cilium/cilium v1.20.5
 	github.com/go-logr/logr v1.4.4
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.45.1
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.4
