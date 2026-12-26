@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/cilium/cilium v1.20.6
 	github.com/go-logr/logr v1.4.4
-	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/ginkgo/v2 v2.40.3
 	github.com/onsi/gomega v1.47.2
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
